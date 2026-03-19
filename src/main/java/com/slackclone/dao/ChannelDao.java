@@ -75,6 +75,7 @@ public class ChannelDao {
         String sql = "SELECT c.id, c.workspace_id, c.name, c.type FROM channels c " +
                      "JOIN channel_members cm1 ON c.id = cm1.channel_id AND cm1.user_id = ? " +
                      "JOIN channel_members cm2 ON c.id = cm2.channel_id AND cm2.user_id = ? " +
+
                      "WHERE c.type = 'DIRECT_MESSAGE' LIMIT 1";
         try (Connection conn = AppConfig.getConnection();
              PreparedStatement stmt = conn.prepareStatement(sql)) {
