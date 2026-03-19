@@ -1010,4 +1010,3 @@ public final class chat_jsp extends org.apache.jasper.runtime.HttpJspBase
     }
   }
 }
-
