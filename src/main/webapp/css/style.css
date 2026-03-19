@@ -110,6 +110,7 @@ button.btn-primary:hover {
 .auth-switch {
     margin-top: 25px;
     font-size: 0.95rem;
+
     color: var(--text-muted);
 }
 
