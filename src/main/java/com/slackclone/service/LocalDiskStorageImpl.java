@@ -18,7 +18,7 @@ public class LocalDiskStorageImpl implements FileStorage {
         if (!directory.exists()) {
             directory.mkdirs();
         }
-    }
+    } 
 
     @Override
     public String saveFile(String fileName, InputStream inputStream) throws IOException {
