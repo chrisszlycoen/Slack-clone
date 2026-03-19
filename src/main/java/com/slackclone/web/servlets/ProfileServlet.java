@@ -61,7 +61,7 @@ public class ProfileServlet extends HttpServlet {
             // Update display name
             String json = req.getReader().lines().collect(Collectors.joining());
             JsonObject payload = gson.fromJson(json, JsonObject.class);
-            String displayName = payload.has("displayName") ? payload.get("displayName").getAsString() : null;
+            String displayName = payload.has("displayName") ? payload.get("displayName").getAsString() : null; 
             if (displayName != null) {
                 userDao.updateDisplayName(userId, displayName);
             }
