@@ -33,6 +33,7 @@ public class FileUploadServlet extends HttpServlet {
         
         // Ensure authentication (In real app, we verify JWT here too)
         // Part of the file
+
         Part filePart = req.getPart("file");
         if (filePart == null) {
             sendError(resp, 400, "No file provided in 'file' parameter");
