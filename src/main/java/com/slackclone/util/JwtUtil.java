@@ -50,6 +50,7 @@ public class JwtUtil {
     }
 
     /**
+
      * Gets the User ID (subject) from the token.
      */
     public static String getUserIdFromToken(String token) {
