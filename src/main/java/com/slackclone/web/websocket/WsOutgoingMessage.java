@@ -14,3 +14,4 @@ public class WsOutgoingMessage {
     public Object getPayload() { return payload; }
     public void setPayload(Object payload) { this.payload = payload; }
 }
+
