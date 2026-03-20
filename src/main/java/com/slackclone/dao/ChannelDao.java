@@ -67,7 +67,7 @@ public class ChannelDao {
         try (Connection conn = AppConfig.getConnection();
              PreparedStatement stmt = conn.prepareStatement(sql)) {
             stmt.setString(1, channelId);
-            stmt.setString(2, userId);
+            stmt.setString(2, userId); 
             stmt.executeUpdate();
         } catch (SQLException e) { e.printStackTrace(); }
     }
