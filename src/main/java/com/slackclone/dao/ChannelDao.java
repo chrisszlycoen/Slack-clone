@@ -42,6 +42,7 @@ public class ChannelDao {
                 }
             }
         } catch (SQLException e) { e.printStackTrace(); }
+
         return channels;
     }
 
