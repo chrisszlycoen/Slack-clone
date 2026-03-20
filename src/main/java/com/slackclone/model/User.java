@@ -8,6 +8,7 @@ public class User {
     @Expose private String email;
     private String passwordHash;
     @Expose private String status;
+
     @Expose private String avatarUrl;
     @Expose private String displayName;
 
