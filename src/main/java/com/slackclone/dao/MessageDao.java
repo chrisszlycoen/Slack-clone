@@ -29,6 +29,7 @@ public class MessageDao {
              PreparedStatement stmt = conn.prepareStatement(sql)) {
             stmt.setString(1, channelId);
             stmt.setInt(2, limit);
+
             try (ResultSet rs = stmt.executeQuery()) {
                 while (rs.next()) {
                     messages.add(mapRow(rs));
