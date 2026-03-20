@@ -209,7 +209,7 @@ public final class register_jsp extends org.apache.jasper.runtime.HttpJspBase
       out.write("        });\n");
       out.write("    </script>\n");
       out.write("</body>\n");
-      out.write("</html>\n");
+      out.write("</html>\n"); 
     } catch (java.lang.Throwable t) {
       if (!(t instanceof jakarta.servlet.jsp.SkipPageException)){
         out = _jspx_out;
