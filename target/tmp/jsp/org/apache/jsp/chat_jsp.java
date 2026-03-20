@@ -250,8 +250,8 @@ public final class chat_jsp extends org.apache.jasper.runtime.HttpJspBase
       out.write("          <!-- Emoji Picker — OUTSIDE input-box so overflow doesn't clip it -->\n");
       out.write("          <div id=\"emoji-picker\">\n");
       out.write("              <div class=\"emoji-search\"><input type=\"text\" placeholder=\"Search emoji…\" oninput=\"filterEmoji(this.value)\"></div>\n");
-      out.write("              <div class=\"emoji-grid\" id=\"emoji-grid\"></div>\n");
       out.write("          </div>\n");
+      out.write("              <div class=\"emoji-grid\" id=\"emoji-grid\"></div>\n");
       out.write("\n");
       out.write("          <!-- Mention Popup — OUTSIDE input-box -->\n");
       out.write("          <div id=\"mention-popup\"></div>\n");
