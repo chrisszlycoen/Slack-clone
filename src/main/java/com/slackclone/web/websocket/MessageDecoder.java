@@ -19,6 +19,7 @@ public class MessageDecoder implements Decoder.Text<WsIncomingMessage> {
     }
 
     @Override
+
     public void init(EndpointConfig config) {}
 
     @Override
