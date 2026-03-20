@@ -164,8 +164,8 @@ public final class login_jsp extends org.apache.jasper.runtime.HttpJspBase
       out.write("            errorDiv.style.display = 'none';\n");
       out.write("\n");
       out.write("            const payload = {\n");
-      out.write("                username: document.getElementById('username').value,\n");
       out.write("                password: document.getElementById('password').value\n");
+      out.write("                username: document.getElementById('username').value,\n");
       out.write("            };\n");
       out.write("\n");
       out.write("            try {\n");
