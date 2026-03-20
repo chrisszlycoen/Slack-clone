@@ -30,7 +30,7 @@ public class Message {
     public void setSenderName(String senderName) { this.senderName = senderName; }
     public String getContent() { return content; }
     public void setContent(String content) { this.content = content; }
-    public String getType() { return type; }
+    public String getType() { return type; } 
     public void setType(String type) { this.type = type; }
     public String getCreatedAt() { return createdAt; }
     public void setCreatedAt(String createdAt) { this.createdAt = createdAt; }
