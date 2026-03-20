@@ -3,7 +3,7 @@ package com.slackclone.web.servlets;
 import com.google.gson.Gson;
 import com.slackclone.dao.UserDao;
 import com.slackclone.model.User;
-import com.slackclone.util.JwtUtil;
+import com.slackclone.util.JwtUtil; 
 import jakarta.servlet.annotation.WebServlet;
 import jakarta.servlet.http.Cookie;
 import jakarta.servlet.http.HttpServlet;
