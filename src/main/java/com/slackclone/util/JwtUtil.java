@@ -43,7 +43,7 @@ public class JwtUtil {
      */
     public static Claims extractClaims(String token) {
         return Jwts.parserBuilder()
-                .setSigningKey(SECRET_KEY)
+                .setSigningKey(SECRET_KEY) 
                 .build()
                 .parseClaimsJws(token)
                 .getBody();
