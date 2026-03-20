@@ -1,7 +1,7 @@
 package com.slackclone.config;
 
-import com.zaxxer.hikari.HikariConfig;
 import com.zaxxer.hikari.HikariDataSource;
+import com.zaxxer.hikari.HikariConfig;
 
 import java.io.IOException;
 import java.sql.Connection;
