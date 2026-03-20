@@ -30,8 +30,8 @@ public class JwtUtil {
         return Jwts.builder()
                 .setSubject(userId)
                 .claim("username", username)
-                .setIssuedAt(now)
                 .setExpiration(exp)
+                .setIssuedAt(now)
                 .signWith(SECRET_KEY, SignatureAlgorithm.HS256)
                 .compact();
     }
