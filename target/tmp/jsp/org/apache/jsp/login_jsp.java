@@ -132,8 +132,8 @@ public final class login_jsp extends org.apache.jasper.runtime.HttpJspBase
       out.write("    <div class=\"auth-container\">\n");
       out.write("        <h1>Welcome back</h1>\n");
       out.write("        \n");
-      out.write("        <div id=\"auth-error\">Invalid credentials</div>\n");
       out.write("\n");
+      out.write("        <div id=\"auth-error\">Invalid credentials</div>\n");
       out.write("        <form id=\"loginForm\">\n");
       out.write("            <div class=\"input-group\">\n");
       out.write("                <label for=\"username\">Username</label>\n");
