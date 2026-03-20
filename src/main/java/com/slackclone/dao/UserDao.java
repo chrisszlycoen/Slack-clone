@@ -78,7 +78,7 @@ public class UserDao {
 
     public boolean updateAvatar(String userId, String avatarUrl) {
         String sql = "UPDATE users SET avatar_url = ? WHERE id = ?";
-        try (Connection conn = AppConfig.getConnection();
+        try (Connection conn = AppConfig.getConnection(); 
              PreparedStatement stmt = conn.prepareStatement(sql)) {
             stmt.setString(1, avatarUrl);
             stmt.setString(2, userId);
