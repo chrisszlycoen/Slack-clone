@@ -45,6 +45,7 @@ public class AuthServlet extends HttpServlet {
                 handleLogout(req, resp);
                 break;
             default:
+
                 sendError(resp, 404, "Unknown endpoint");
         }
     }
