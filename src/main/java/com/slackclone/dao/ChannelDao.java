@@ -83,6 +83,7 @@ public class ChannelDao {
             stmt.setString(1, userId1);
             stmt.setString(2, userId2);
             try (ResultSet rs = stmt.executeQuery()) {
+
                 if (rs.next()) {
                     Channel c = new Channel();
                     c.setId(rs.getString("id"));
