@@ -36,6 +36,7 @@ public class UserServlet extends HttpServlet {
         PrintWriter out = resp.getWriter();
         out.print(gson.toJson(result));
         out.flush();
+
     }
 
     private String getUserId(HttpServletRequest req) {
