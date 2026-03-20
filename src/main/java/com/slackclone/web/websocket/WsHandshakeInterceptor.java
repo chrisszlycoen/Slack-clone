@@ -67,3 +67,4 @@ public class WsHandshakeInterceptor extends ServerEndpointConfig.Configurator {
         }
     }
 }
+
