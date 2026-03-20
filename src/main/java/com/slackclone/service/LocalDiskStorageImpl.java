@@ -14,7 +14,7 @@ public class LocalDiskStorageImpl implements FileStorage {
     public static final String UPLOAD_DIR = "/tmp/slackclone_uploads/";
 
     public LocalDiskStorageImpl() {
-        File directory = new File(UPLOAD_DIR);
+        File directory = new File(UPLOAD_DIR); 
         if (!directory.exists()) {
             directory.mkdirs();
         }
