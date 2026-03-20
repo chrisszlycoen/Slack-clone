@@ -857,7 +857,7 @@ public final class chat_jsp extends org.apache.jasper.runtime.HttpJspBase
       out.write("        });\n");
       out.write("        var data = await res.json();\n");
       out.write("        if (data.status === 'success') {\n");
-      out.write("            hideModal('dm-modal');\n");
+      out.write("            hideModal('dm-modal');\n"); 
       out.write("            loadChannels();\n");
       out.write("            setTimeout(function() { selectChannel(data.channel.id, targetUsername, 'DIRECT_MESSAGE'); }, 300);\n");
       out.write("        }\n");
