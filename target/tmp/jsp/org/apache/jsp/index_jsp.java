@@ -37,7 +37,7 @@ public final class index_jsp extends org.apache.jasper.runtime.HttpJspBase
   private volatile org.apache.tomcat.InstanceManager _jsp_instancemanager;
   private volatile jakarta.el.ExpressionFactory _el_expressionfactory;
 
-  public java.util.Map<java.lang.String,java.lang.Long> getDependants() {
+  public java.util.Map<java.lang.String,java.lang.Long> getDependants() { 
     return _jspx_dependants;
   }
 
