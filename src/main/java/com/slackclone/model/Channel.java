@@ -7,7 +7,7 @@ public class Channel {
     @Expose private String workspaceId;
     @Expose private String name;
     @Expose private String type; // PUBLIC, PRIVATE, DIRECT_MESSAGE
-    @Expose private String dmUsername; // For DM channels: the other user's name
+    @Expose private String dmUsername; // For DM channels: the other user's name 
 
     public Channel() {}
 
