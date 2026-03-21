@@ -50,8 +50,8 @@ public class ChatEndpoint {
 
     @OnMessage
     public void onMessage(WsIncomingMessage message, Session session) {
-        String senderId  = (String) session.getUserProperties().get("userId");
         String senderName = (String) session.getUserProperties().get("username");
+        String senderId  = (String) session.getUserProperties().get("userId");
         if (senderName == null) senderName = userNames.getOrDefault(senderId, "User");
 
         if (message.getAction() == null) return;
