@@ -71,4 +71,3 @@ public class MessageServlet extends HttpServlet {
         return null;
     }
 }
-
