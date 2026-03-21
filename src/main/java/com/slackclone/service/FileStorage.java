@@ -5,8 +5,8 @@ import java.io.InputStream;
 public interface FileStorage {
     /**
      * Saves a file and returns its accessible URL path.
-     * @param inputStream The byte stream of the file.
      * @param fileName The original filename.
+     * @param inputStream The byte stream of the file.
 
      * @return The URL or path to access the file.
      */
