@@ -75,7 +75,7 @@ public final class login_jsp extends org.apache.jasper.runtime.HttpJspBase
     return _jsp_instancemanager;
   }
 
-  public void _jspInit() {
+  public void _jspInit() { 
   }
 
   public void _jspDestroy() {
