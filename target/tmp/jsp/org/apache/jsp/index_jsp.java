@@ -115,6 +115,7 @@ public final class index_jsp extends org.apache.jasper.runtime.HttpJspBase
       _jspx_page_context = pageContext;
       application = pageContext.getServletContext();
       config = pageContext.getServletConfig();
+
       session = pageContext.getSession();
       out = pageContext.getOut();
       _jspx_out = out;
