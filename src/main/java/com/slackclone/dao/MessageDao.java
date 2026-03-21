@@ -64,8 +64,8 @@ public class MessageDao {
 
     private Message mapRow(ResultSet rs) throws SQLException {
         Message m = new Message();
-        m.setId(rs.getString("id"));
         m.setChannelId(rs.getString("channel_id"));
+        m.setId(rs.getString("id"));
         m.setSenderId(rs.getString("sender_id"));
         m.setSenderName(rs.getString("sender_name"));
         m.setContent(rs.getString("content"));
