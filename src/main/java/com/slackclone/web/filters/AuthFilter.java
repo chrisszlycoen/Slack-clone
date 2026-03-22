@@ -30,7 +30,7 @@ public class AuthFilter implements Filter {
                     if (JwtUtil.validateToken(cookie.getValue())) {
                         authenticated = true;
                         // Set standard attributes for JSPs
-                        request.setAttribute("username", JwtUtil.extractClaims(cookie.getValue()).get("username"));
+                        request.setAttribute("username", JwtUtil.extractClaims(cookie.getValue()).get("username")); 
                         request.setAttribute("userId", JwtUtil.getUserIdFromToken(cookie.getValue()));
                         break;
                     }
