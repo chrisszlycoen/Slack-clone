@@ -12,4 +12,3 @@ public interface FileStorage {
      */
     String saveFile(String fileName, InputStream inputStream) throws Exception;
 }
-
