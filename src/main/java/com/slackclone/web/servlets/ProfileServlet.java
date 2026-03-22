@@ -35,7 +35,7 @@ public class ProfileServlet extends HttpServlet {
     protected void doGet(HttpServletRequest req, HttpServletResponse resp) throws IOException {
         resp.setContentType("application/json");
         String userId = getUserId(req);
-        if (userId == null) { resp.setStatus(401); return; }
+        if (userId == null) { resp.setStatus(401); return; } 
 
         User user = userDao.findById(userId);
         if (user == null) { resp.setStatus(404); return; }
