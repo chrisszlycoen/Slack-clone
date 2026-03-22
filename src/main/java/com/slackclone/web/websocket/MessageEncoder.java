@@ -17,5 +17,5 @@ public class MessageEncoder implements Encoder.Text<WsOutgoingMessage> {
     public void init(EndpointConfig config) {}
 
     @Override
-    public void destroy() {}
+    public void destroy() {} 
 }
