@@ -3,7 +3,7 @@ package com.slackclone.web.websocket;
 public class WsIncomingMessage {
     private String action; // e.g. SEND_MESSAGE, TYPING_START, PRESENCE_UPDATE
     private String channelId;
-    private String content;
+    private String content; 
     private String fileUrl; // For file sending
 
     public WsIncomingMessage() {}
