@@ -27,7 +27,7 @@ public class WsHandshakeInterceptor extends ServerEndpointConfig.Configurator {
         String token  = null;
 
         // Extract the jwt_token from the cookie string
-        if (cookieHeader != null) {
+        if (cookieHeader != null) { 
             for (String cookieStr : cookieHeader) {
                 for (String part : cookieStr.split(";")) {
                     String trimmed = part.trim();
