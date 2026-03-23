@@ -46,7 +46,7 @@ public class FileUploadServlet extends HttpServlet {
             return;
         }
 
-        try {
+        try { 
             String fileUrl = fileStorage.saveFile(fileName, filePart.getInputStream());
             
             // In a real app we'd save to the `files` table here.
