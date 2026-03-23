@@ -100,8 +100,8 @@ public final class index_jsp extends org.apache.jasper.runtime.HttpJspBase
 
     final jakarta.servlet.jsp.PageContext pageContext;
     jakarta.servlet.http.HttpSession session = null;
-    final jakarta.servlet.ServletContext application;
     final jakarta.servlet.ServletConfig config;
+    final jakarta.servlet.ServletContext application;
     jakarta.servlet.jsp.JspWriter out = null;
     final java.lang.Object page = this;
     jakarta.servlet.jsp.JspWriter _jspx_out = null;
