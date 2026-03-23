@@ -7,6 +7,7 @@ public class WsOutgoingMessage {
     public WsOutgoingMessage(String type, Object payload) {
         this.type = type;
         this.payload = payload;
+
     }
 
     public String getType() { return type; }
