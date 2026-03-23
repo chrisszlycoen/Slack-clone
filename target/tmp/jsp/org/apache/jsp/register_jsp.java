@@ -119,7 +119,7 @@ public final class register_jsp extends org.apache.jasper.runtime.HttpJspBase
       _jspx_out = out;
 
       out.write("\n");
-      out.write("<!DOCTYPE html>\n");
+      out.write("<!DOCTYPE html>\n"); 
       out.write("<html lang=\"en\">\n");
       out.write("<head>\n");
       out.write("    <meta charset=\"UTF-8\">\n");
