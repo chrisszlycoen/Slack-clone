@@ -33,6 +33,7 @@ public class WsHandshakeInterceptor extends ServerEndpointConfig.Configurator {
                     String trimmed = part.trim();
                     if (trimmed.startsWith("jwt_token=")) {
                         token = trimmed.substring("jwt_token=".length());
+
                         break;
                     }
                 }
