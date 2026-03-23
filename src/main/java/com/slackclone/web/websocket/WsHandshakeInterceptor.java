@@ -47,7 +47,7 @@ public class WsHandshakeInterceptor extends ServerEndpointConfig.Configurator {
             if (queryString != null && queryString.contains("token=")) {
                 for (String part : queryString.split("&")) {
                     if (part.startsWith("token=")) {
-                        token = part.substring("token=".length());
+                        token = part.substring("token=".length()); 
                         break;
                     }
                 } 
