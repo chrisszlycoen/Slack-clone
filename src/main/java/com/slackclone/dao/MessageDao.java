@@ -33,7 +33,7 @@ public class MessageDao {
             try (ResultSet rs = stmt.executeQuery()) {
                 while (rs.next()) {
                     messages.add(mapRow(rs));
-                }
+                } 
             }
         } catch (SQLException e) {
             e.printStackTrace();
