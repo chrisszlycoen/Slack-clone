@@ -72,6 +72,7 @@ public class FileUploadServlet extends HttpServlet {
                 return cd.substring(cd.indexOf('=') + 1).trim().replace("\"", "");
             }
         }
+
         return null;
     }
 
