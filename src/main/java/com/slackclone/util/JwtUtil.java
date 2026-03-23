@@ -1,4 +1,4 @@
-package com.slackclone.util;
+package com.slackclone.util; 
 
 import com.slackclone.config.AppConfig;
 import io.jsonwebtoken.ExpiredJwtException;
