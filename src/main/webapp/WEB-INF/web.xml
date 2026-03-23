@@ -11,7 +11,7 @@
         <session-timeout>30</session-timeout>
         <cookie-config>
             <http-only>true</http-only>
-            <secure>false</secure> <!-- Set to true in prod with HTTPS -->
+            <secure>false</secure> <!-- Set to true in prod with HTTPS --> 
         </cookie-config>
     </session-config>
 
