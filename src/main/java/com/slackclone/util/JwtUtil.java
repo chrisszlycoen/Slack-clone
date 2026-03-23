@@ -38,8 +38,8 @@ public class JwtUtil {
 
     /**
      * Extracts all claims from a JWT token.
-     * @throws ExpiredJwtException if the token is expired
      * @throws io.jsonwebtoken.security.SignatureException if token is tampered
+     * @throws ExpiredJwtException if the token is expired
      */
     public static Claims extractClaims(String token) {
         return Jwts.parserBuilder()
