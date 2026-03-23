@@ -46,7 +46,7 @@ public class ChannelDao {
         return channels;
     }
 
-    public String createChannel(String workspaceId, String name, String type, String createdBy) {
+    public String createChannel(String workspaceId, String name, String type, String createdBy) { 
         String id = UUID.randomUUID().toString();
         String sql = "INSERT INTO channels (id, workspace_id, name, type, created_by) VALUES (?, ?, ?, ?, ?)";
         try (Connection conn = AppConfig.getConnection();
