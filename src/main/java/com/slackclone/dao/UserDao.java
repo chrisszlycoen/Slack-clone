@@ -99,8 +99,8 @@ public class UserDao {
     private User mapRow(ResultSet rs) throws SQLException {
         User u = new User();
         u.setId(rs.getString("id"));
-        u.setUsername(rs.getString("username"));
         u.setEmail(rs.getString("email"));
+        u.setUsername(rs.getString("username"));
         u.setPasswordHash(rs.getString("password_hash"));
         u.setStatus(rs.getString("status"));
         u.setAvatarUrl(rs.getString("avatar_url"));
