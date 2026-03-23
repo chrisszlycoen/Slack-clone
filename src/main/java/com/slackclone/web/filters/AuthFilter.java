@@ -46,7 +46,7 @@ public class AuthFilter implements Filter {
             filterChain.doFilter(request, response);
         } else {
             if (path.equals("/chat.jsp")) {
-                response.sendRedirect(request.getContextPath() + "/login.jsp");
+                response.sendRedirect(request.getContextPath() + "/login.jsp"); 
                 return;
             }
             filterChain.doFilter(request, response);
