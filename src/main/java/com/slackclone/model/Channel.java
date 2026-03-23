@@ -1,4 +1,4 @@
-package com.slackclone.model;
+package com.slackclone.model; 
 
 import com.google.gson.annotations.Expose;
 
