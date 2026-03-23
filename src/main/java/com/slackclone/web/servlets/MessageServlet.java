@@ -39,6 +39,7 @@ public class MessageServlet extends HttpServlet {
             return;
         }
 
+
         int limit = 50;
         try {
             if (req.getParameter("limit") != null) {
