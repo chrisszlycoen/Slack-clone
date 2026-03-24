@@ -60,6 +60,7 @@ public class MessageDao {
             e.printStackTrace();
             return null;
         }
+
     }
 
     private Message mapRow(ResultSet rs) throws SQLException {
