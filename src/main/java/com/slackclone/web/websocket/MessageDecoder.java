@@ -25,4 +25,3 @@ public class MessageDecoder implements Decoder.Text<WsIncomingMessage> {
     @Override
     public void destroy() {}
 }
-
