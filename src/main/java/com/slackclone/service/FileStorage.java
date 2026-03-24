@@ -3,7 +3,7 @@ package com.slackclone.service;
 import java.io.InputStream;
 
 
-public interface FileStorage {
+public interface FileStorage { 
     /**
      * Saves a file and returns its accessible URL path.
      * @param inputStream The byte stream of the file.
