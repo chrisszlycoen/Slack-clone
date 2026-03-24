@@ -29,3 +29,4 @@ public class Channel {
     public String getDmUsername() { return dmUsername; }
     public void setDmUsername(String dmUsername) { this.dmUsername = dmUsername; }
 }
+
