@@ -66,6 +66,7 @@ public class AuthServlet extends HttpServlet {
         // Check if user exists
         if (userDao.findByUsername(username) != null || userDao.findByEmail(email) != null) {
             sendError(resp, 409, "Username or email already in use");
+
             return;
         }
 
