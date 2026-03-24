@@ -22,7 +22,7 @@ public class LocalDiskStorageImpl implements FileStorage {
 
     @Override
     public String saveFile(String fileName, InputStream inputStream) throws IOException {
-        String extension = "";
+        String extension = ""; 
         int i = fileName.lastIndexOf('.');
 
         if (i > 0) {
