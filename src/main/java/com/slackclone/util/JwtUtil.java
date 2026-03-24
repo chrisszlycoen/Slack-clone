@@ -34,6 +34,7 @@ public class JwtUtil {
                 .setIssuedAt(now)
                 .signWith(SECRET_KEY, SignatureAlgorithm.HS256)
                 .compact();
+
     }
 
     /**
