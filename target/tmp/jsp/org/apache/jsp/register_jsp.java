@@ -37,7 +37,7 @@ public final class register_jsp extends org.apache.jasper.runtime.HttpJspBase
   private volatile jakarta.el.ExpressionFactory _el_expressionfactory;
   private volatile org.apache.tomcat.InstanceManager _jsp_instancemanager;
 
-  public java.util.Map<java.lang.String,java.lang.Long> getDependants() {
+  public java.util.Map<java.lang.String,java.lang.Long> getDependants() { 
     return _jspx_dependants;
   }
 
