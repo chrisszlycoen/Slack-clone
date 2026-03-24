@@ -17,7 +17,7 @@ public class LocalDiskStorageImpl implements FileStorage {
         File directory = new File(UPLOAD_DIR); 
         if (!directory.exists()) {
             directory.mkdirs();
-        }
+        } 
     } 
 
     @Override
