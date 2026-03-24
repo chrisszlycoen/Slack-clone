@@ -4,8 +4,8 @@ import com.google.gson.annotations.Expose;
 
 public class User {
     @Expose private String id;
-    @Expose private String username;
     @Expose private String email;
+    @Expose private String username;
     private String passwordHash;
     @Expose private String status;
 
