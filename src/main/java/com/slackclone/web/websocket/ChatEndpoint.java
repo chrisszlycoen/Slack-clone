@@ -40,8 +40,8 @@ public class ChatEndpoint {
         session.getUserProperties().put("userId", userId);
         session.getUserProperties().put("username", username);
 
-        userSessions.computeIfAbsent(userId, k -> ConcurrentHashMap.newKeySet()).add(session);
         userNames.put(userId, username);
+        userSessions.computeIfAbsent(userId, k -> ConcurrentHashMap.newKeySet()).add(session);
 
         // Broadcast presence online
         broadcastToAll(new WsOutgoingMessage("PRESENCE_UPDATE",
