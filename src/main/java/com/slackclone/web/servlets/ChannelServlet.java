@@ -119,4 +119,3 @@ public class ChannelServlet extends HttpServlet {
         resp.getWriter().flush();
     }
 }
-
