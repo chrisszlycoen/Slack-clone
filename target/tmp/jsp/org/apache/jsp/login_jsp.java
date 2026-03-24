@@ -127,8 +127,8 @@ public final class login_jsp extends org.apache.jasper.runtime.HttpJspBase
       out.write("    <title>Login | Slack Clone</title>\n");
       out.write("    <link rel=\"stylesheet\" href=\"css/style.css\">\n");
       out.write("</head>\n");
-      out.write("<body class=\"auth-body\">\n");
       out.write("\n");
+      out.write("<body class=\"auth-body\">\n");
       out.write("    <div class=\"auth-container\">\n");
       out.write("        <h1>Welcome back</h1>\n");
       out.write("        \n");
