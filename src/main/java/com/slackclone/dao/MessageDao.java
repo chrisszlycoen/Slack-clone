@@ -69,7 +69,7 @@ public class MessageDao {
         m.setId(rs.getString("id"));
         m.setSenderId(rs.getString("sender_id"));
         m.setSenderName(rs.getString("sender_name"));
-        m.setContent(rs.getString("content"));
+        m.setContent(rs.getString("content")); 
         m.setType(rs.getString("type"));
         // Convert to ISO 8601 so JS new Date() parses correctly
         Timestamp ts = rs.getTimestamp("created_at");
