@@ -29,8 +29,8 @@ public class AppConfig {
 
         // Initialize HikariCP Connection Pool
         HikariConfig config = new HikariConfig();
-        config.setJdbcUrl(properties.getProperty("db.url"));
         config.setUsername(properties.getProperty("db.username"));
+        config.setJdbcUrl(properties.getProperty("db.url"));
         config.setPassword(properties.getProperty("db.password"));
         config.setDriverClassName(properties.getProperty("db.driverClassName"));
         
