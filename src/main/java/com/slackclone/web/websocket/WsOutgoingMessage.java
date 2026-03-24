@@ -10,8 +10,8 @@ public class WsOutgoingMessage {
 
     }
 
-    public String getType() { return type; }
     public void setType(String type) { this.type = type; }
+    public String getType() { return type; }
     public Object getPayload() { return payload; }
     public void setPayload(Object payload) { this.payload = payload; }
 }
