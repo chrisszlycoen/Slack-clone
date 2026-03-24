@@ -24,7 +24,7 @@ public class Message {
     public void setId(String id) { this.id = id; }
     public String getChannelId() { return channelId; }
     public void setChannelId(String channelId) { this.channelId = channelId; }
-    public String getSenderId() { return senderId; }
+    public String getSenderId() { return senderId; } 
     public void setSenderId(String senderId) { this.senderId = senderId; }
     public String getSenderName() { return senderName; }
     public void setSenderName(String senderName) { this.senderName = senderName; }
