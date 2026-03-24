@@ -78,7 +78,7 @@ public class ChannelServlet extends HttpServlet {
         }
     }
 
-    private void handleCreateDM(HttpServletRequest req, HttpServletResponse resp, String userId) throws IOException {
+    private void handleCreateDM(HttpServletRequest req, HttpServletResponse resp, String userId) throws IOException { 
         String json = req.getReader().lines().collect(Collectors.joining());
         JsonObject payload = gson.fromJson(json, JsonObject.class);
         String targetUserId = payload.has("targetUserId") ? payload.get("targetUserId").getAsString() : null;
