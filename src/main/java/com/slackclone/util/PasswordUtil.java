@@ -18,7 +18,7 @@ public class PasswordUtil {
     /**
      * Verifies a plaintext password against a hashed one.
      * @param plainTextPassword The user's input password.
-     * @param hashedPassword The stored hash from the database.
+     * @param hashedPassword The stored hash from the database. 
      * @return True if passwords match, false otherwise.
      */
     public static boolean verifyPassword(String plainTextPassword, String hashedPassword) {
