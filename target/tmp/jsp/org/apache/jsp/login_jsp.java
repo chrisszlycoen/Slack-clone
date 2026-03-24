@@ -39,7 +39,7 @@ public final class login_jsp extends org.apache.jasper.runtime.HttpJspBase
 
   public java.util.Map<java.lang.String,java.lang.Long> getDependants() {
     return _jspx_dependants;
-  }
+  } 
 
   public java.util.Set<java.lang.String> getPackageImports() {
     return _jspx_imports_packages;
