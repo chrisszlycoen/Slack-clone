@@ -57,8 +57,8 @@ public class FileUploadServlet extends HttpServlet {
             result.put("fileName", fileName);
 
             PrintWriter out = resp.getWriter();
-            out.print(gson.toJson(result));
             out.flush();
+            out.print(gson.toJson(result));
 
         } catch (Exception e) {
             e.printStackTrace();
