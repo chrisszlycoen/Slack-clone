@@ -21,6 +21,7 @@ public class MessageDao {
         List<Message> messages = new ArrayList<>();
         String sql = "SELECT m.id, m.channel_id, m.sender_id, u.username AS sender_name, " +
                      "m.content, m.type, m.created_at " +
+
                      "FROM messages m " +
                      "LEFT JOIN users u ON m.sender_id = u.id " +
                      "WHERE m.channel_id = ? " +
