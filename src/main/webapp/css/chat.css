@@ -471,4 +471,3 @@ body {
     to { opacity: 1; transform: translateY(0); }
 }
 .message-group.new { animation: slideIn 0.2s ease forwards; }
-
