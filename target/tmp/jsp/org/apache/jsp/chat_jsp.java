@@ -178,7 +178,7 @@ public final class chat_jsp extends org.apache.jasper.runtime.HttpJspBase
       out.write("                  <span class=\"sidebar-section-title\">Channels</span>\n");
       out.write("                  <button class=\"section-add-btn\" title=\"Add channel\" onclick=\"showModal('channel-modal')\">+</button>\n");
       out.write("              </div>\n");
-      out.write("              <div id=\"channel-list\"></div>\n");
+      out.write("              <div id=\"channel-list\"></div>\n"); 
       out.write("          </div>\n");
       out.write("          <div class=\"sidebar-section\">\n");
       out.write("              <div class=\"sidebar-section-header\">\n");
