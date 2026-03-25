@@ -6,7 +6,7 @@ public interface FileStorage {
     /**
      * Saves a file and returns its accessible URL path.
      * @param fileName The original filename.
-     * @param inputStream The byte stream of the file.
+     * @param inputStream The byte stream of the file. 
 
      * @return The URL or path to access the file.
      */
