@@ -66,8 +66,8 @@ public class UserDao {
              ResultSet rs = stmt.executeQuery(sql)) {
             while (rs.next()) {
                 User u = new User();
-                u.setUsername(rs.getString(2));
                 u.setId(rs.getString(1));
+                u.setUsername(rs.getString(2));
                 u.setEmail(rs.getString(3));
                 u.setStatus(rs.getString(5));
                 u.setAvatarUrl(rs.getString(6));
