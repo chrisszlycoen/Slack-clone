@@ -407,7 +407,7 @@ public final class chat_jsp extends org.apache.jasper.runtime.HttpJspBase
       out.write("    activeChannel = channelId;\n");
       out.write("    activeChannelType = channelType || 'PUBLIC';\n");
       out.write("\n");
-      out.write("    document.querySelectorAll('.channel-item').forEach(function(el) { el.classList.remove('active'); });\n");
+      out.write("    document.querySelectorAll('.channel-item').forEach(function(el) { el.classList.remove('active'); });\n"); 
       out.write("    var activeEl = document.querySelector('.channel-item[data-id=\"' + channelId + '\"]');\n");
       out.write("    if (activeEl) { activeEl.classList.add('active'); activeEl.classList.remove('has-unread'); }\n");
       out.write("\n");
