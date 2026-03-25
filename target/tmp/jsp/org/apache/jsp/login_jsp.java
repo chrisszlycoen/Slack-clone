@@ -154,6 +154,7 @@ public final class login_jsp extends org.apache.jasper.runtime.HttpJspBase
       out.write("\n");
       out.write("    <script>\n");
       out.write("        document.getElementById('loginForm').addEventListener('submit', async (e) => {\n");
+
       out.write("            e.preventDefault();\n");
       out.write("            const btn = document.getElementById('loginBtn');\n");
       out.write("            const errorDiv = document.getElementById('auth-error');\n");
