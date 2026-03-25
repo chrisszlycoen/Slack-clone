@@ -56,6 +56,7 @@ public class UserDao {
         } catch (SQLException e) { e.printStackTrace(); return false; }
     }
 
+
     public List<User> getAllUsers() {
         List<User> users = new ArrayList<>();
         String sql = "SELECT id, username, email, '', status, avatar_url, display_name FROM users ORDER BY username";
