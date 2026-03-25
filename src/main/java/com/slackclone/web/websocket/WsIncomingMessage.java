@@ -12,7 +12,7 @@ public class WsIncomingMessage {
     public void setAction(String action) { this.action = action; }
     public String getChannelId() { return channelId; }
     public void setChannelId(String channelId) { this.channelId = channelId; }
-    public String getContent() { return content; }
+    public String getContent() { return content; } 
     public void setContent(String content) { this.content = content; }
     public String getFileUrl() { return fileUrl; }
     public void setFileUrl(String fileUrl) { this.fileUrl = fileUrl; }
