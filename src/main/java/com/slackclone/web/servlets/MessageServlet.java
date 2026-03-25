@@ -29,7 +29,7 @@ public class MessageServlet extends HttpServlet {
         resp.setContentType("application/json");
 
         String userId = getUserId(req);
-        if (userId == null) {
+        if (userId == null) { 
             resp.setStatus(401);
             return;
         }
