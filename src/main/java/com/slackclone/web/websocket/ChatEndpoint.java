@@ -11,7 +11,7 @@ import java.util.Set;
 import java.util.concurrent.ConcurrentHashMap;
 
 @ServerEndpoint(
-    value = "/ws/chat",
+    value = "/ws/chat", 
     configurator = WsHandshakeInterceptor.class,
     decoders = MessageDecoder.class,
     encoders = MessageEncoder.class
