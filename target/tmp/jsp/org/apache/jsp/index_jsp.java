@@ -107,7 +107,6 @@ public final class index_jsp extends org.apache.jasper.runtime.HttpJspBase
     jakarta.servlet.jsp.JspWriter _jspx_out = null;
     jakarta.servlet.jsp.PageContext _jspx_page_context = null;
 
-
     try {
       response.setContentType("text/html;charset=UTF-8");
       pageContext = _jspxFactory.getPageContext(this, request, response,
