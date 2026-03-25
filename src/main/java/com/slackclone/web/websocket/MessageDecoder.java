@@ -5,6 +5,7 @@ import jakarta.websocket.DecodeException;
 import jakarta.websocket.Decoder;
 import jakarta.websocket.EndpointConfig;
 
+
 public class MessageDecoder implements Decoder.Text<WsIncomingMessage> {
     private static final Gson gson = new Gson();
 
