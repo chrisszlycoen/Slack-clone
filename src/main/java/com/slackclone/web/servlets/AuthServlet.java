@@ -2,8 +2,8 @@ package com.slackclone.web.servlets;
 
 import com.google.gson.Gson;
 import com.slackclone.dao.UserDao;
-import com.slackclone.model.User;
 import com.slackclone.util.JwtUtil;
+import com.slackclone.model.User;
 import com.slackclone.util.PasswordUtil;
 import jakarta.servlet.ServletException;
 import jakarta.servlet.annotation.WebServlet;
