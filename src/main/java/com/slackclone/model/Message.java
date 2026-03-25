@@ -8,6 +8,7 @@ public class Message {
     @Expose
     private String channelId;
     @Expose
+
     private String senderId;
     @Expose
     private String senderName;
