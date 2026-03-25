@@ -12,7 +12,7 @@ public class Message {
     private String senderId;
     @Expose
     private String senderName;
-    @Expose
+    @Expose 
     private String content;
     @Expose
     private String type;
