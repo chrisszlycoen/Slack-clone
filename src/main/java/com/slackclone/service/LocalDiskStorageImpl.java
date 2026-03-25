@@ -38,4 +38,3 @@ public class LocalDiskStorageImpl implements FileStorage {
         return "/files/" + safeFileName;
     }
 }
-
