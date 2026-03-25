@@ -70,7 +70,7 @@ public class ChannelDao {
             stmt.setString(2, userId); 
             stmt.executeUpdate();
         } catch (SQLException e) { e.printStackTrace(); }
-    }
+    } 
 
     public Channel findOrCreateDM(String userId1, String userId2, String workspaceId) {
         String sql = "SELECT c.id, c.workspace_id, c.name, c.type FROM channels c " +
