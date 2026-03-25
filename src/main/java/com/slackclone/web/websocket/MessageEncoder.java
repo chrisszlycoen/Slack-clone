@@ -6,7 +6,7 @@ import com.google.gson.Gson;
 import jakarta.websocket.EndpointConfig;
 
 public class MessageEncoder implements Encoder.Text<WsOutgoingMessage> {
-    private static final Gson gson = new Gson();
+    private static final Gson gson = new Gson(); 
 
     @Override 
     public String encode(WsOutgoingMessage msg) throws EncodeException {
