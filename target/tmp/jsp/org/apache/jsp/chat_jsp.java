@@ -429,6 +429,7 @@ public final class chat_jsp extends org.apache.jasper.runtime.HttpJspBase
       out.write("    try {\n");
       out.write("        const res = await fetch('/api/users');\n");
       out.write("        const data = await res.json();\n");
+
       out.write("        if (data.status === 'success') allUsers = data.data;\n");
       out.write("    } catch (e) { console.error('Failed to load users', e); }\n");
       out.write("}\n");
