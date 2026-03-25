@@ -20,3 +20,4 @@ public class MessageEncoder implements Encoder.Text<WsOutgoingMessage> {
 
     public void destroy() {} 
 }
+
