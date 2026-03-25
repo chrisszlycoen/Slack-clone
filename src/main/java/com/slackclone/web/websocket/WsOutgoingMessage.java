@@ -13,6 +13,6 @@ public class WsOutgoingMessage {
     public void setType(String type) { this.type = type; }
     public String getType() { return type; }
     public Object getPayload() { return payload; }
-    public void setPayload(Object payload) { this.payload = payload; }
+    public void setPayload(Object payload) { this.payload = payload; } 
 }
 
