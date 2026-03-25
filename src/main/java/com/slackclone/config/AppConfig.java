@@ -73,4 +73,3 @@ public class AppConfig {
         return properties.getProperty(key);
     }
 }
-
