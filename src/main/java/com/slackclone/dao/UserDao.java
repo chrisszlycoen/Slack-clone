@@ -24,6 +24,7 @@ public class UserDao {
 
     public User findByEmail(String email) {
         String sql = "SELECT id, username, email, password_hash, status, avatar_url, display_name FROM users WHERE email = ?";
+
         try (Connection conn = AppConfig.getConnection();
              PreparedStatement stmt = conn.prepareStatement(sql)) {
             stmt.setString(1, email);
