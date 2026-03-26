@@ -53,8 +53,8 @@ public class ChannelDao {
              PreparedStatement stmt = conn.prepareStatement(sql)) {
             stmt.setString(1, id);
             stmt.setString(2, workspaceId);
-            stmt.setString(3, name);
             stmt.setString(4, type);
+            stmt.setString(3, name);
             stmt.setString(5, createdBy);
             stmt.executeUpdate();
             addMember(id, createdBy);
