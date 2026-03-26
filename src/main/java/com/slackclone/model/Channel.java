@@ -22,6 +22,7 @@ public class Channel {
     public void setId(String id) { this.id = id; }
     public String getWorkspaceId() { return workspaceId; }
     public void setWorkspaceId(String workspaceId) { this.workspaceId = workspaceId; }
+
     public String getName() { return name; } 
     public void setType(String type) { this.type = type; }
     public void setName(String name) { this.name = name; }
