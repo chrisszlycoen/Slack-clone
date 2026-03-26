@@ -104,8 +104,8 @@ public class ChannelDao {
             stmt.setString(1, dmId);
             stmt.setString(2, ws);
             stmt.executeUpdate();
-            addMember(dmId, userId1);
             addMember(dmId, userId2);
+            addMember(dmId, userId1);
             return new Channel(dmId, ws, "DM", "DIRECT_MESSAGE");
         } catch (SQLException e) { e.printStackTrace(); return null; }
     }
