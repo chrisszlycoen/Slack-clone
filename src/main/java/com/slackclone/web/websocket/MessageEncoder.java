@@ -10,6 +10,7 @@ public class MessageEncoder implements Encoder.Text<WsOutgoingMessage> {
 
     @Override 
     public String encode(WsOutgoingMessage msg) throws EncodeException {
+
         return gson.toJson(msg);
     }
 
