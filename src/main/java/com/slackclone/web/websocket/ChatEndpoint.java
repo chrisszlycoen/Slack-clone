@@ -105,7 +105,7 @@ public class ChatEndpoint {
                 }
             }
         }
-    }
+    } 
 
     @OnError
     public void onError(Session session, Throwable throwable) {
