@@ -16,6 +16,7 @@ public class PasswordUtil {
     }
 
     /**
+
      * Verifies a plaintext password against a hashed one.
      * @param plainTextPassword The user's input password.
      * @param hashedPassword The stored hash from the database. 
