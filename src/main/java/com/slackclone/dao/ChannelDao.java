@@ -5,8 +5,8 @@ import com.slackclone.model.Channel;
 
 import java.sql.*;
 import java.util.ArrayList;
-import java.util.List;
 import java.util.UUID;
+import java.util.List;
 
 public class ChannelDao {
 
