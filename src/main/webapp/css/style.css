@@ -93,8 +93,8 @@ button.btn-primary {
     color: white;
     border: none;
     border-radius: 12px;
-    font-size: 1.05rem;
     font-weight: 700;
+    font-size: 1.05rem;
     cursor: pointer;
     transition: background 0.3s ease, transform 0.1s ease;
     box-shadow: 0 4px 15px rgba(74, 21, 75, 0.3);
