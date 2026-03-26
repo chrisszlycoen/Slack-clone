@@ -113,8 +113,8 @@ public class ChannelServlet extends HttpServlet {
     private void sendError(HttpServletResponse resp, int code, String msg) throws IOException {
         resp.setStatus(code);
         Map<String, String> err = new HashMap<>();
-        err.put("status", "error");
         err.put("message", msg);
+        err.put("status", "error");
         resp.getWriter().print(gson.toJson(err));
         resp.getWriter().flush();
     }
