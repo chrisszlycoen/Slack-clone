@@ -10,6 +10,6 @@ public interface FileStorage {
 
      * @return The URL or path to access the file.
      */
-    String saveFile(String fileName, InputStream inputStream) throws Exception;
+    String saveFile(String fileName, InputStream inputStream) throws Exception; 
 }
 
