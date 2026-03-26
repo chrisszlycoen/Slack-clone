@@ -98,7 +98,7 @@ public final class register_jsp extends org.apache.jasper.runtime.HttpJspBase
     }
 
     final jakarta.servlet.jsp.PageContext pageContext;
-    jakarta.servlet.http.HttpSession session = null;
+    jakarta.servlet.http.HttpSession session = null; 
     final jakarta.servlet.ServletContext application;
     final jakarta.servlet.ServletConfig config;
     jakarta.servlet.jsp.JspWriter out = null;
