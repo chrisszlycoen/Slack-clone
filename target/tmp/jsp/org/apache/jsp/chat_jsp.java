@@ -782,6 +782,7 @@ public final class chat_jsp extends org.apache.jasper.runtime.HttpJspBase
       out.write("    onInputChange();\n");
       out.write("}\n");
       out.write("\n");
+
       out.write("// ──────────────────────────────────────────────────────────\n");
       out.write("//  CLICK OUTSIDE — close popups\n");
       out.write("// ──────────────────────────────────────────────────────────\n");
