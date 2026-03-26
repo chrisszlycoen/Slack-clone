@@ -51,7 +51,7 @@ body {
     border-right: 1px solid var(--border);
 }
 .workspace-icon {
-    width: 44px; height: 44px;
+    width: 44px; height: 44px; 
     border-radius: 10px;
     background: linear-gradient(135deg, #611f69, #4a154b);
     color: white;
