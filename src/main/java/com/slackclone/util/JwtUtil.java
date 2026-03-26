@@ -57,7 +57,7 @@ public class JwtUtil {
      */
     public static String getUserIdFromToken(String token) {
         try {
-            Claims claims = extractClaims(token);
+            Claims claims = extractClaims(token); 
             return claims.getSubject();
         } catch (Exception e) {
             return null; // Invalid token or expired
