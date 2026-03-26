@@ -86,7 +86,7 @@ public class ChannelDao {
 
                 if (rs.next()) {
                     Channel c = new Channel();
-                    c.setId(rs.getString("id"));
+                    c.setId(rs.getString("id")); 
                     c.setWorkspaceId(rs.getString("workspace_id"));
                     c.setType(rs.getString("type"));
                     c.setName(rs.getString("name"));
